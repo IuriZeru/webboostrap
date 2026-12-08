@@ -27,7 +27,7 @@
 }
 @media (max-width: 767.98px) {
   .phones {
-    display:flex;
-    justify-content:center
+    position:relative;
+    left:-50px
   }
 }
