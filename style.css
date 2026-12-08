@@ -25,9 +25,9 @@
   object-fit: cover;
   border-radius: 20px;
 }
-@media (max-width: 767.98px) {
+@media (max-width: 600px) {
   .phones {
-    position:relative;
-    left:-50px
+   display:flex;
+    justify-content:center
   }
 }
