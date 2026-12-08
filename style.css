@@ -18,9 +18,9 @@
 
 .phones { max-width: 380px; }
 .phones .app-screen {
-  left: 42.5%;
+  left: 42%;
   top: 2%;
-  width: 52.5%;
+  width: 52%;
   aspect-ratio: 210 / 470;
   object-fit: cover;
   border-radius: 20px;
