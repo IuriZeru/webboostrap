@@ -26,6 +26,15 @@
 .vehicle-card:hover { transform: translateY(-4px); box-shadow: 0 0.5rem 1.25rem rgba(0,0,0,0.08) !important; }
 
 .phones { max-width: 320px; }
+.about-phone {
+  width: 210px;
+}
+.about-phone img {
+  aspect-ratio: 210 / 450;
+  border: 8px solid #000000;
+  border-radius: 36px;
+  object-fit: cover;
+}
 .phones .app-screen {
   left: 42%;
   top: 2%;
