@@ -15,6 +15,13 @@
 
 .footer-links li { margin-bottom: 8px; }
 .footer-links a  { color: #000; text-decoration: none; }
+.footer-links a:hover { color: #5c3cf2; }
+
+/* Shared vehicle & icon helpers for Vehicles / Details / About pages */
+.spec-icon   { width: 18px; height: 18px; object-fit: contain; }
+.filter-icon { width: 22px; height: 22px; object-fit: contain; }
+.vehicle-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.vehicle-card:hover { transform: translateY(-4px); box-shadow: 0 0.5rem 1.25rem rgba(0,0,0,0.08) !important; }
 
 .phones { max-width: 380px; }
 .phones .app-screen {
