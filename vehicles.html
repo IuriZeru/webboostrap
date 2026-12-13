@@ -38,6 +38,30 @@
 
   <main class="container py-5">
     <h1 class="fw-bold text-center mb-4">Select a vehicle group</h1>
+
+    <!-- Category filter buttons (Bootstrap flex + rounded-pill buttons) -->
+    <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+      <button type="button" class="btn btn-brand rounded-pill px-4 fw-semibold group-btn active" data-group="all">All vehicles</button>
+      <button type="button" class="btn btn-light border rounded-pill px-4 fw-semibold d-flex align-items-center gap-2 group-btn" data-group="sedan">
+        <img src="img/cars/sedan.svg" alt="" class="filter-icon">Sedan
+      </button>
+      <button type="button" class="btn btn-light border rounded-pill px-4 fw-semibold d-flex align-items-center gap-2 group-btn" data-group="cabriolet">
+        <img src="img/cars/cabriolet.svg" alt="" class="filter-icon">Cabriolet
+      </button>
+      <button type="button" class="btn btn-light border rounded-pill px-4 fw-semibold d-flex align-items-center gap-2 group-btn" data-group="pickup">
+        <img src="img/cars/pickup.svg" alt="" class="filter-icon">Pickup
+      </button>
+      <button type="button" class="btn btn-light border rounded-pill px-4 fw-semibold d-flex align-items-center gap-2 group-btn" data-group="suv">
+        <img src="img/cars/suv.svg" alt="" class="filter-icon">SUV
+      </button>
+      <button type="button" class="btn btn-light border rounded-pill px-4 fw-semibold d-flex align-items-center gap-2 group-btn" data-group="minivan">
+        <img src="img/cars/van.svg" alt="" class="filter-icon">Minivan
+      </button>
+    </div>
+
+    <!-- Vehicles Grid: 1 col mobile, 2 cols tablet, 3 cols desktop -->
+    <section class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="vehicles-grid">
+    </section>
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
