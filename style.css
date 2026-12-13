@@ -1,5 +1,4 @@
-/* Brand colors & buttons */
-.bg-brand   { background-color: #5c3cf2; }
+﻿.bg-brand   { background-color: #5c3cf2; }
 .text-brand { color: #5c3cf2; }
 
 .btn-brand,  .btn-brand:hover  { background-color: #5c3cf2; color: #fff; }
@@ -8,7 +7,6 @@
 
 .navbar .nav-link:hover { color: #5c3cf2; }
 
-/* Images & icons */
 .car-image  { width: 100%; height: 160px; object-fit: contain; background: #fff; }
 .stat-icon  { width: 40px; height: 40px; }
 .store      { height: 32px; }
@@ -19,7 +17,6 @@
 .footer-links a  { color: #000; text-decoration: none; }
 .footer-links a:hover { color: #5c3cf2; }
 
-/* Shared vehicle & icon helpers for Vehicles / Details / About pages */
 .spec-icon   { width: 18px; height: 18px; object-fit: contain; }
 .filter-icon { width: 22px; height: 22px; object-fit: contain; }
 .group-btn.active .filter-icon { filter: brightness(0) invert(1); }
