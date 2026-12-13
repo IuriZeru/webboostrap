@@ -459,5 +459,33 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Filter vehicle cards by selected category button
+    const groupButtons = document.querySelectorAll('.group-btn');
+    const vehicleItems = document.querySelectorAll('.vehicle-item');
+    const emptyMessage = document.getElementById('no-vehicles');
+
+    groupButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        groupButtons.forEach((b) => {
+          b.classList.remove('btn-brand', 'active');
+          b.classList.add('btn-light', 'border');
+        });
+        btn.classList.remove('btn-light', 'border');
+        btn.classList.add('btn-brand', 'active');
+
+        const selectedGroup = btn.dataset.group;
+        let visibleCount = 0;
+
+        vehicleItems.forEach((item) => {
+          const match = selectedGroup === 'all' || item.dataset.group === selectedGroup;
+          item.classList.toggle('d-none', !match);
+          if (match) visibleCount++;
+        });
+
+        emptyMessage.hidden = visibleCount > 0;
+      });
+    });
+  </script>
 </body>
 </html>
