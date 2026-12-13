@@ -240,5 +240,45 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Car database matching vehicles.html links (?car=...)
+    const cars = {
+      'mercedes-sedan':     { name: 'Mercedes',   type: 'Sedan',     price: '$25', img: 'img/mercedes-sedan.jpg',     gear: 'Automat', fuel: 'PB 95',  doors: '4', seats: '5', distance: '500 km' },
+      'mercedes-sport':     { name: 'Mercedes',   type: 'Sport',     price: '$50', img: 'img/mercedes-sport.jpg',     gear: 'Manual',  fuel: 'PB 95',  doors: '2', seats: '2', distance: '400 km' },
+      'mercedes-sedan-2':   { name: 'Mercedes',   type: 'Sedan',     price: '$45', img: 'img/mercedes-sedan-2.jpg',   gear: 'Automat', fuel: 'PB 95',  doors: '4', seats: '5', distance: '600 km' },
+      'porsche-cayenne':    { name: 'Porsche',    type: 'SUV',       price: '$40', img: 'img/porsche-cayenne.jpg',    gear: 'Automat', fuel: 'PB 95',  doors: '4', seats: '5', distance: '650 km' },
+      'toyota-sedan':       { name: 'Toyota',     type: 'Sedan',     price: '$35', img: 'img/toyota-sedan.jpg',       gear: 'Manual',  fuel: 'PB 95',  doors: '4', seats: '5', distance: '700 km' },
+      'porsche-macan':      { name: 'Porsche',    type: 'SUV',       price: '$50', img: 'img/porsche-macan.jpg',      gear: 'Automat', fuel: 'PB 95',  doors: '4', seats: '5', distance: '600 km' },
+      'mercedes-van':       { name: 'Mercedes',   type: 'Van',       price: '$50', img: 'img/mercedes-van.jpg',       gear: 'Automat', fuel: 'PB 95',  doors: '4', seats: '7', distance: '800 km' },
+      'toyota-sport':       { name: 'Toyota',     type: 'Sport',     price: '$60', img: 'img/toyota-sport.jpg',       gear: 'Manual',  fuel: 'PB 95',  doors: '2', seats: '2', distance: '450 km' },
+      'maybach-sedan':      { name: 'Maybach',    type: 'Sedan',     price: '$70', img: 'img/maybach-sedan.jpg',      gear: 'Automat', fuel: 'PB 95',  doors: '4', seats: '4', distance: '750 km' },
+      'bmw-cabriolet':      { name: 'BMW',        type: 'Cabriolet', price: '$55', img: 'img/bmw-cabriolet.jpg',      gear: 'Automat', fuel: 'PB 95',  doors: '2', seats: '4', distance: '500 km' },
+      'mercedes-cabriolet': { name: 'Mercedes',   type: 'Cabriolet', price: '$65', img: 'img/mercedes-cabriolet.jpg', gear: 'Automat', fuel: 'PB 95',  doors: '2', seats: '4', distance: '550 km' },
+      'ford-pickup':        { name: 'Ford',       type: 'Pickup',    price: '$45', img: 'img/ford-pickup.jpg',        gear: 'Manual',  fuel: 'Diesel', doors: '4', seats: '5', distance: '900 km' },
+      'toyota-pickup':      { name: 'Toyota',     type: 'Pickup',    price: '$50', img: 'img/toyota-pickup.jpg',      gear: 'Automat', fuel: 'Diesel', doors: '4', seats: '5', distance: '950 km' },
+      'vw-minivan':         { name: 'Volkswagen', type: 'Minivan',   price: '$40', img: 'img/vw-minivan.jpg',         gear: 'Manual',  fuel: 'Diesel', doors: '4', seats: '7', distance: '850 km' },
+      'tesla':              { name: 'Tesla Model 3', type: 'Sedan',  price: '$65', img: 'img/tesla.jpg',              gear: 'Automat', fuel: 'Electric', doors: '4', seats: '5', distance: '520 km' },
+      'bmw-x5':             { name: 'BMW X5',     type: 'SUV',       price: '$95', img: 'img/x5.jpg',                 gear: 'Automat', fuel: 'Diesel', doors: '4', seats: '5', distance: '800 km' },
+      'toyota-camry':       { name: 'Toyota Camry', type: 'Sedan',   price: '$50', img: 'img/images.jpg',             gear: 'Automat', fuel: 'Hybrid', doors: '4', seats: '5', distance: '900 km' }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const selected = cars[params.get('car')] || cars['mercedes-sedan'];
+
+    document.getElementById('car-name').textContent = selected.name;
+    document.getElementById('car-type').textContent = selected.type;
+    document.getElementById('car-price').textContent = selected.price;
+    document.getElementById('car-main-img').src = selected.img;
+    document.getElementById('car-main-img').alt = `${selected.name} ${selected.type}`;
+    document.getElementById('spec-gear').textContent = selected.gear;
+    document.getElementById('spec-fuel').textContent = selected.fuel;
+    document.getElementById('spec-doors').textContent = selected.doors;
+    document.getElementById('spec-seats').textContent = selected.seats;
+    document.getElementById('spec-distance').textContent = selected.distance;
+
+    document.getElementById('btn-rent').addEventListener('click', () => {
+      document.getElementById('rent-notice').hidden = false;
+    });
+  </script>
 </body>
 </html>
