@@ -7,8 +7,7 @@ Versiunea cu **Bootstrap 5** a proiectului `Rent-Car`. Structura este gândită 
 - **`index.html`** — Pagina principală (Hero + formular de rezervare, Popular Vehicles, Why Choose Us, Facts In Numbers, Download App, Footer).
 - **`vehicles.html`** — Catalogul complet cu cele 14 mașini și filtrare pe categorii (`All`, `Sedan`, `Cabriolet`, `Pickup`, `SUV`, `Minivan`).
 - **`details.html`** — Pagina de detalii pentru fiecare mașină (`details.html?car=mercedes-sedan` etc.), specificații tehnice, echipamente și secțiunea „Other cars”.
-- **`about.html`** — Pagina „About Us” (avantaje, statistici `20k+ / 540+ / 25+`, secțiunea „Unlock unforgettable memories”, banner aplicație mobilă, recenzii clienți, CTA).
-- **`contact.html`** — Pagina „Contact Us” cu datele de contact și formular interactiv.
+- **`about.html`** — Pagina „About Us” (avantaje, statistici `20k+ / 540+ / 25+`, secțiunea „Unlock unforgettable memories on the road”, banner aplicație mobilă, recenzii clienți, CTA).
 
 ## Clase Bootstrap folosite cel mai des
 
